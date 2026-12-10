@@ -1,0 +1,9 @@
+{
+  "name": "weekly-tech-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Weekly team check-in and emerging technology dashboard",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

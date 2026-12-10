@@ -1,0 +1,53 @@
+[
+  {
+    "id": "sample-1",
+    "createdAt": "2026-12-07T15:30:00.000Z",
+    "name": "Alex Morgan",
+    "team": "Innovation",
+    "accomplishments": "Built an internal AI dashboard prototype and completed a comparison of three developer tools.",
+    "goals": "Run a team pilot, collect usability feedback, and prepare launch recommendations.",
+    "blockers": "API access approval is still pending.",
+    "tools": [
+      {
+        "name": "GitHub Copilot",
+        "description": "AI-assisted code generation and debugging.",
+        "link": "https://github.com/features/copilot",
+        "rating": "5"
+      }
+    ]
+  },
+  {
+    "id": "sample-2",
+    "createdAt": "2026-12-08T15:30:00.000Z",
+    "name": "Priya Shah",
+    "team": "Operations",
+    "accomplishments": "Automated two weekly reporting workflows and documented the revised intake process.",
+    "goals": "Measure time saved and roll the workflow out to a second team.",
+    "blockers": "Reporting data arrives inconsistently from one source.",
+    "tools": [
+      {
+        "name": "Power Automate",
+        "description": "Low-code workflow and data automation.",
+        "link": "https://powerautomate.microsoft.com/",
+        "rating": "4"
+      }
+    ]
+  },
+  {
+    "id": "sample-3",
+    "createdAt": "2026-12-09T15:30:00.000Z",
+    "name": "Jordan Lee",
+    "team": "Data Science",
+    "accomplishments": "Benchmarked a local language model and prepared a secure evaluation environment.",
+    "goals": "Test retrieval quality and document model tradeoffs.",
+    "blockers": "Need additional GPU capacity for larger benchmarks.",
+    "tools": [
+      {
+        "name": "Ollama",
+        "description": "Local model management and inference.",
+        "link": "https://ollama.com/",
+        "rating": "4"
+      }
+    ]
+  }
+]
