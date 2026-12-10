@@ -1,5 +1,9 @@
 # Loom Video Upload Instructions
 
+A real 45-second WebM walkthrough is available at [screenshots/weekly-tech-pulse-tutorial.webm](./screenshots/weekly-tech-pulse-tutorial.webm).
+
+Loom displayed an upload-plan modal in the signed-in account, so the file could not be uploaded without selecting a paid Loom plan. You can upload the local WebM directly after upgrading or when an upload entitlement is available.
+
 1. Open [loom.com](https://www.loom.com/) and sign in.
 2. Choose **Start recording** or **New recording**.
 3. Record the browser tab showing `http://localhost:4173`.
