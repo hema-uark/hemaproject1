@@ -40,7 +40,7 @@ The app stores data in `submissions.json` on the server, allowing submissions to
 
 ### Assignment submission checklist
 
-- Live application: https://rawatlal.github.io/weekly-tech-pulse/
+- Repository: https://github.com/hema-uark/hemaproject1
 - Local application: run `npm start`, then open `http://localhost:4173`
 - Source: the complete project directory
 - Tutorial: see [TUTORIAL.md](./TUTORIAL.md) for the 1–2 paragraph walkthrough and [video script](./TUTORIAL_SCRIPT.js)
