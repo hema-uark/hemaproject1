@@ -15,6 +15,8 @@ Use this checklist when submitting the Weekly Tech Pulse assignment.
   - [Tutorial script](./TUTORIAL_SCRIPT.js)
   - [WebM recording](./screenshots/weekly-tech-pulse-tutorial.webm)
   - [WebM recording with spoken audio](./screenshots/weekly-tech-pulse-tutorial-with-audio.webm)
+  - [MP4 recording](./screenshots/weekly-tech-pulse-tutorial.mp4)
+  - [MP4 recording with spoken audio](./screenshots/weekly-tech-pulse-tutorial-with-audio.mp4)
   - [Recording automation script](../../.copilot/session-state/21b64297-227d-4b4a-9d82-2ccc75c78515/files/weekly-tech-pulse-record.js)
 - [x] **AI development section**
   - [AI tool usage and representative prompts](./AI_USAGE.md)

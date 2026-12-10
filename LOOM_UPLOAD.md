@@ -1,6 +1,6 @@
 # Loom Video Upload Instructions
 
-A narrated 45-second WebM walkthrough is available at [screenshots/weekly-tech-pulse-tutorial-with-audio.webm](./screenshots/weekly-tech-pulse-tutorial-with-audio.webm).
+A narrated walkthrough is available as [MP4](./screenshots/weekly-tech-pulse-tutorial-with-audio.mp4) and [WebM](./screenshots/weekly-tech-pulse-tutorial-with-audio.webm).
 
 Loom displayed an upload-plan modal in the signed-in account, so the file could not be uploaded without selecting a paid Loom plan. You can upload the local WebM directly after upgrading or when an upload entitlement is available.
 
