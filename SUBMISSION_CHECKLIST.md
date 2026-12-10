@@ -4,9 +4,11 @@ Use this checklist when submitting the Weekly Tech Pulse assignment.
 
 ## Required deliverables
 
-- [x] **Live application**
+- [x] **Source repository**
   - Repository: https://github.com/hema-uark/hemaproject1
-  - Local URL: http://localhost:4173
+- [ ] **Public application URL**
+  - The app is local-only until hosted on a public service.
+  - Run locally at http://localhost:4173.
 - [x] **Complete source project**
   - [Project README](./README.md)
   - [Source package: weekly-tech-pulse-final.zip](./weekly-tech-pulse-final.zip)
@@ -33,11 +35,12 @@ Use this checklist when submitting the Weekly Tech Pulse assignment.
 
 - **Tutorial URL:** `[add the public Loom or hosted-video URL here]`
 - **Source:** [weekly-tech-pulse-final.zip](./weekly-tech-pulse-final.zip)
-- **Live application:** https://github.com/hema-uark/hemaproject1
+- **Public application URL:** `[add the deployed application URL here]`
 
 ## Submission verification
 
-- [x] Application loads locally and is publicly deployed.
+- [x] Application loads locally.
+- [ ] Application is publicly deployed.
 - [x] Users can create weekly check-ins.
 - [x] Check-ins support accomplishments, goals, blockers, tools, and 1-5 ratings.
 - [x] Dashboard shows submissions and summary statistics.
